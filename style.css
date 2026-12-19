@@ -109,3 +109,5 @@ footer .brush{font-size:38px;color:var(--gold2)}
 .toc-sec{color:var(--mist);font-size:13.5px;line-height:1.7}
 .next .prev{display:block;margin-top:22px;font-size:16px;color:var(--mist);text-shadow:none}
 @media(max-width:640px){.toc-item{flex-wrap:wrap;gap:6px 14px}.toc-sec{flex-basis:100%}}
+
+.homelink{position:fixed;top:18px;left:22px;z-index:60;color:#f6d98a;text-decoration:none;font-size:24px;letter-spacing:.25em;text-shadow:0 0 16px rgba(232,185,74,.8);opacity:.9;transition:.3s}.homelink:hover{opacity:1;text-shadow:0 0 26px rgba(246,217,138,1)}
