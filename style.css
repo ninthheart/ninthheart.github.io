@@ -95,3 +95,17 @@ footer .brush{font-size:38px;color:var(--gold2)}
 .sym-card .sym-verse{margin-top:14px;color:var(--gold2);font-size:14.5px}
 @media(max-width:900px){.sym-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.sym-grid{grid-template-columns:1fr}.sym{opacity:.55}.guide-sym{width:28px;height:28px}}
+
+/* v0.7 上元真經經書區 */
+.scripture-verse a,.verse a{color:#f6d98a;text-decoration:none;text-shadow:0 0 14px rgba(232,185,74,.65);transition:.3s}
+.scripture-verse a:hover,.verse a:hover{text-shadow:0 0 26px rgba(246,217,138,1);color:#fff3d9}
+.verse-quote{font-size:clamp(22px,3.4vw,34px);text-align:center;border-left:0;padding:10px 0}
+.scripture-note{text-align:center;color:var(--mist);font-size:13.5px;letter-spacing:.14em;margin-top:44px}
+.toc{max-width:820px;margin:0 auto;padding:2vh 24px 6vh;display:grid;gap:0}
+.toc-item{display:flex;align-items:baseline;gap:18px;padding:18px 10px;border-bottom:1px solid rgba(232,185,74,.18);text-decoration:none;transition:.3s}
+.toc-item:hover{background:rgba(232,185,74,.06);padding-left:20px}
+.toc-num{color:var(--gold);font-size:13px;letter-spacing:.3em;white-space:nowrap}
+.toc-name{color:#fff3d9;font-size:clamp(24px,3.6vw,34px);white-space:nowrap;text-shadow:0 0 16px rgba(232,185,74,.45)}
+.toc-sec{color:var(--mist);font-size:13.5px;line-height:1.7}
+.next .prev{display:block;margin-top:22px;font-size:16px;color:var(--mist);text-shadow:none}
+@media(max-width:640px){.toc-item{flex-wrap:wrap;gap:6px 14px}.toc-sec{flex-basis:100%}}
