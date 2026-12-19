@@ -24,6 +24,8 @@ ${L('ch3.html',`<g data-g="wheel"><circle cx="70" cy="248" r="36" fill="none" st
 ${L('ch4.html',`<g data-g="four"><path d="M150 248 L150 208 A40 40 0 0 1 190 248 Z" fill="#f2c94c"/><path d="M150 248 L190 248 A40 40 0 0 1 150 288 Z" fill="#f3ead6"/><path d="M150 248 L150 288 A40 40 0 0 1 110 248 Z" fill="#c93a2e"/><path d="M150 248 L110 248 A40 40 0 0 1 150 208 Z" fill="#16222e"/><circle cx="150" cy="248" r="11" fill="#0b1d2a" stroke="#f6d98a" stroke-width="2"/><circle cx="150" cy="248" r="3.5" fill="#f6d98a"/></g>`)}
 ${L('ch5.html',`<g data-g="bagua"><circle cx="230" cy="248" r="37" fill="#a52a20"/>${web}</g>`)}
 ${L('ch9.html',`<g data-g="taiji1">${taiji(150,348,42,'#101820','#f3ead6')}</g>`)}
+${L('ch7.html',`<g data-g="cundi"><circle cx="52" cy="348" r="30" fill="none" stroke="#ffe9b0" stroke-width="2"/><circle cx="52" cy="348" r="22" fill="none" stroke="#e8b94a" stroke-width="3"/><circle cx="52" cy="348" r="9" fill="#f2c94c"/><text x="52" y="395" text-anchor="middle" font-size="15" fill="#f6d98a" font-family="serif">準提</text></g>`)}
+${L('ch8.html',`<g data-g="fireflies"><circle cx="248" cy="326" r="9" fill="#f2c94c"/><circle cx="270" cy="348" r="9" fill="#f3ead6"/><circle cx="248" cy="370" r="9" fill="#c93a2e"/><circle cx="226" cy="348" r="9" fill="#7fb3c8"/><circle cx="248" cy="348" r="4" fill="#ffe9b0"/><text x="248" y="395" text-anchor="middle" font-size="15" fill="#f6d98a" font-family="serif">眾生</text></g>`)}
 ${L('ch6.html',`<g data-g="thunder"><text x="150" y="420" text-anchor="middle" font-size="21" letter-spacing="8" fill="#f6d98a" font-family="serif">霄霆霹雳雷震</text></g>`)}
 </svg>`}
 const big=document.getElementById('bigDiagram');if(big)big.innerHTML=diagramSVG();
