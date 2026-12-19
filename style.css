@@ -111,3 +111,10 @@ footer .brush{font-size:38px;color:var(--gold2)}
 @media(max-width:640px){.toc-item{flex-wrap:wrap;gap:6px 14px}.toc-sec{flex-basis:100%}}
 
 .homelink{position:fixed;top:18px;left:22px;z-index:60;color:#f6d98a;text-decoration:none;font-size:24px;letter-spacing:.25em;text-shadow:0 0 16px rgba(232,185,74,.8);opacity:.9;transition:.3s}.homelink:hover{opacity:1;text-shadow:0 0 26px rgba(246,217,138,1)}
+
+/* 卷軸配色：深夜藍軌道＋金色滑桿 */
+html{scrollbar-color:#b98a2e #07131f;scrollbar-width:thin}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:#07131f}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#e8b94a,#8a6420);border-radius:8px;border:2px solid #07131f}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#f6d98a,#b98a2e)}
